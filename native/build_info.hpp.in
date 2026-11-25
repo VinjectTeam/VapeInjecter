@@ -1,0 +1,4 @@
+#pragma once
+namespace vape {
+inline constexpr const char *PayloadSha256 = "@PRODUCT_SHA256@";
+}

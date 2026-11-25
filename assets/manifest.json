@@ -1,0 +1,96 @@
+[
+  {
+    "path": "assets\\LOGO_TEXTURE.png",
+    "sha256": "838f41e2081733f644d998b610d67abbe03af2d4b4a82bb50b87b7761bb2922e",
+    "size": [
+      111,
+      22
+    ]
+  },
+  {
+    "path": "assets\\MASK_BOTTOM_TEXTURE.png",
+    "sha256": "abd5577042089d503cd917e553bb91fc77505dde2d635ce8576ee4e3a141c15f",
+    "size": [
+      91,
+      46
+    ]
+  },
+  {
+    "path": "assets\\MASK_LEFT_TEXTURE.png",
+    "sha256": "e70e678d0c9a8deeca6759f419a28c1522e52c82b97dbc766da49abd8031a46e",
+    "size": [
+      154,
+      185
+    ]
+  },
+  {
+    "path": "assets\\MASK_RIGHT_TEXTURE.png",
+    "sha256": "c489c0d8f05c34aacb88c28efd51ce9035cdd962c209790012c7cb7cae6975cf",
+    "size": [
+      111,
+      162
+    ]
+  },
+  {
+    "path": "assets\\MASK_TOP_TEXTURE.png",
+    "sha256": "980603fd7e71be3e6b737890da51c15eea7cb5de5441613eb4b00885b990e691",
+    "size": [
+      268,
+      210
+    ]
+  },
+  {
+    "path": "assets\\MIN_TEXTURE.png",
+    "sha256": "6a62a85c4fd860ded7d9e9d9446b9cbc05e64eacbace6b2fd1e805ecd27e54ec",
+    "size": [
+      8,
+      2
+    ]
+  },
+  {
+    "path": "assets\\RECT_TEXTURE.png",
+    "sha256": "cb99b5833d18d28e38a2230bf22bbce674468a4c972f9b72878d43d2931a9b03",
+    "size": [
+      80,
+      80
+    ]
+  },
+  {
+    "path": "assets\\X_TEXTURE.png",
+    "sha256": "5041ef6f6b0bce2f4e4218dc793dd3889096cd049a179ce16cd6b0da6dd3c4a1",
+    "size": [
+      8,
+      8
+    ]
+  },
+  {
+    "path": "assets/regular.ttf",
+    "bytes": 43240,
+    "sha256": "f23811c2bc970de22180d4a03a4398e3917d0079c4836e9b1cd4e0381af2fa32"
+  },
+  {
+    "path": "assets/semibold.otf",
+    "bytes": 63116,
+    "sha256": "9e7ff2f279f8c497d687d1248d17e7a8c19784d945698c4bc8f9168fe9e351cb"
+  },
+  {
+    "path": "assets\\vertex.glsl",
+    "exe_offset": 3747632,
+    "sha256": "fa311c4f0862d8169a975576143f3925309fbcaa819a8af69f6c8ce92f709309"
+  },
+  {
+    "path": "assets\\rounded.glsl",
+    "exe_offset": 3747872,
+    "sha256": "5e97ef42c24c51c81f76e7a151dc2caa5bb0d5eff0aeb291158c778c4d50d48f"
+  },
+  {
+    "path": "assets\\stroke.glsl",
+    "exe_offset": 3748656,
+    "sha256": "c1fe4f67dc5bd56328a6d31c3a019d8260807af7444b676e72a73ac1d241e02e"
+  },
+  {
+    "path": "assets\\shadow.glsl",
+    "exe_offset": 3750752,
+    "sha256": "afba23588997cd3c6b62da97b6be91f7a4f8346eeee019d08b41e4d535051a44"
+  }
+]

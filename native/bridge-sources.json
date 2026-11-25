@@ -1,0 +1,32 @@
+[
+  {
+    "source": "Vape-v4/native/dllmain.c",
+    "source_sha256": "d8e215afd7f9dc17b2ec49b3433f91f0e953aab663f6ddfa5cad7028ae23a509",
+    "snapshot": "native/bridge/runtime_entry.c",
+    "snapshot_sha256": "e37e21849896f9ca031fc5e51d11b59c0c34b86cd16f88b2543c7ffa1c9847d6"
+  },
+  {
+    "source": "Vape-v4/native/native_bridge.c",
+    "source_sha256": "2aac1472abeea849d59ee315907d320ded2eb97a0a96c584a18edb46f06cdf88",
+    "snapshot": "native/bridge/native_methods.c",
+    "snapshot_sha256": "44a10a0cbc48c23c30674fe0af21c278b9aeb37c75d79b62d797bb68fbc2387a"
+  },
+  {
+    "source": "Vape-v4/native/loader_bootstrap.c",
+    "source_sha256": "0b0a544ff858bf0e2f860f8bdef47deb1708a10b0c2d202ea8f1dc1b82ed758c",
+    "snapshot": "native/bridge/bootstrap_service.c",
+    "snapshot_sha256": "74da25033421251162e9b3941cb1c3ccb5a244cb8eb518b34911d93886faa6df"
+  },
+  {
+    "source": "Vape-v4/native/loader_bootstrap.h",
+    "source_sha256": "636c05d8c2f2da84eb1b541c3fbd4f0172c9a6604a4e6753c70e3356e6858a27",
+    "snapshot": "native/bridge/bootstrap_service.h",
+    "snapshot_sha256": "636c05d8c2f2da84eb1b541c3fbd4f0172c9a6604a4e6753c70e3356e6858a27"
+  },
+  {
+    "source": "Vape-v4/native/vape421_native.h",
+    "source_sha256": "9e64dc4b52fff707391a4edd35113e61f7ed6cf2ee6c94a35f54afffe5bf7f94",
+    "snapshot": "native/bridge/runtime_api.h",
+    "snapshot_sha256": "9e64dc4b52fff707391a4edd35113e61f7ed6cf2ee6c94a35f54afffe5bf7f94"
+  }
+]
